@@ -1,0 +1,28 @@
+@host = http://localhost:5000
+
+
+
+###
+# Get all courses
+
+GET {{host}}/courses
+
+###
+# Create a Course
+
+POST {{host}}/courses
+Content-Type: application/json
+
+{
+  "title": "Tarek Fundamentals",
+  "description": "Learn Tarek from scratch",
+  "instructor": "Tarek Alba",
+  "duration": "50 hours",
+  "category": "Tarek Development"
+}
+
+###
+# Get course by id
+# Replace with a real id returned from POST
+
+GET {{host}}/courses/6b091a3db9a4b0a53bca4959
